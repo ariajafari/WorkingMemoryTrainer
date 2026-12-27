@@ -1,0 +1,19 @@
+# Audio playback and recording
+pygame==2.6.1
+sounddevice==0.5.6
+numpy
+
+# Offline speech recognition and evaluation
+faster-whisper==1.2.1
+# PyAV 19 is incompatible with faster-whisper 1.2.1 audio decoding.
+av>=18,<19
+rapidfuzz
+
+# Graphical interface
+PySide6_Essentials
+
+# Persian PDF reports
+reportlab
+arabic-reshaper
+python-bidi
+jdatetime

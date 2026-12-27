@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+.venv-build/
+
+# IDE
+.vscode/
+
+# Build and distribution
+build/
+dist/
+release/
+*.exe
+*.msi
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Speech recognition model
+/models/Nava-ct2/
+
+# Private user data
+/recordings/
+/reports/
+
+# Temporary files
+*.tmp
+*.log
+
+# Secrets
+.env
+.env.*
